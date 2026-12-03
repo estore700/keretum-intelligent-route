@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Landing page integration
+- Keep public-page CTA destinations in one typed configuration module and compose the landing page from reusable frontend sections, so it can be integrated without rewriting destinations across the UI.
